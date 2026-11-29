@@ -12,3 +12,5 @@ assets/libs/
 assets/rendercv/rendercv_output/*.typ
 Gemfile.lock
 vendor/
+bin/asset_manifest.yml
+bin/asset_manifest.local.yml
