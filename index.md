@@ -25,20 +25,20 @@ social: true # includes social icons at the bottom of the page
 
 <div class="glass-card" markdown="1">
 ### Bio
-👋 Welcome! I am a Ph.D. Candidate in Finance at Sichuan University. I am on the 2026/2027 academic job market and available for interviews ([My CV]({{ '/assets/pdf/2-CV-CAO.pdf' | relative_url }}?v=20261028)).
+👋 Welcome! I am a Ph.D. Candidate in Corporate Finance at Sichuan University. I am on the 2026/2027 academic job market and available for interviews ([My CV]({{ '/assets/pdf/2-CV-CAO.pdf' | relative_url }}?v=20261129)).
 
-🌏 My research interests are corporate governance and sustainability, and I'm enthusiastic about large language models, text analysis, and agentic AI and their use in research (see my [personal projects](/repositories/)). 
+🌏 I study corporate governance and sustainability, and I'm enthusiastic about large language models, text analysis, agentic AI and their use in research (see my [personal repository](/repositories/)). 
 
-🇩🇪 I was sponsored by the China Scholarship Council (CSC) as a visiting Ph.D student in Finance at TUM School of Management, Technical University of Munich, Germany (2023–2024), under the supervision of Prof. Sebastian Müller, CFA. 
+🇩🇪 I was sponsored by the China Scholarship Council (CSC) as a visiting Ph.D student in Finance at TUM School of Management, Technical University of Munich, Germany (2023–2024).
 
-🇫🇷 🇱🇺 Prior to conducting academic research, I earned a Master's degree in Accounting and Finance from EDHEC Business School in France (2021), and worked as a financial analyst at PingPong Payment S.A. in Luxembourg (2021).
+🇫🇷 🇱🇺 Prior to doctoral research, I earned a Master's degree in Accounting and Finance from EDHEC Business School in France (2021), and worked as a financial analyst at PingPong Payment S.A. in Luxembourg (2021).
 </div>
 
 <div class="glass-card" markdown="1">
 ### Research Interests
 *   Shareholder activism
-*   Corporate governance
-*   Sustainable finance and climate change
+*   Sustainable finance
+*   AI delegation and governance
 </div>  
 
 <div class="glass-card" markdown="1">
@@ -52,7 +52,7 @@ social: true # includes social icons at the bottom of the page
   </div>
   <div class="custom-audio-player">
     <audio id="jmp-audio" preload="metadata">
-      <source src="{{ '/assets/audio/jmp-audio.m4a' | relative_url }}" type="audio/mp4">
+      <source src="{{ '/assets/audio/jmp_audio_dec.m4a' | relative_url }}" type="audio/mp4">
       Your browser does not support the audio element.
     </audio>
     
@@ -215,13 +215,13 @@ document.addEventListener("DOMContentLoaded", function() {
 });
 </script>
 
-Using a large language model to classify environmental shareholder proposals, we find that proposals advancing to a public vote significantly suppress green innovation. The decline is stronger with higher shareholder support and concentrated in shareholders' disclosure demands. We provide compensation and reputation channels to reveal how shareholder pressure alters incentives for long-horizon environmental investment. Nevertheless, activism instead promotes innovation among environmentally laggards, during climate-concerned periods, or under institutional sponsorship. Our findings highlight the unintended friction of public ESG engagement in the absence of informed target selection and timing. 
+Using large language models to classify environmental shareholder proposals, we find that green innovation declines after proposals reach a public vote, particularly for those demanding disclosures. This weakening of innovation incentives is consistent with managerial defensive retrenchment rather than task substitution. Targeted firms curb climate discussions and adopt fewer green pay metrics, yet suffer more environmental incidents. Conversely, voted proposals promote patenting among environmental laggards, during climate-concern periods, and under institutional sponsorship. Our findings highlight the costs of unresolved public proposals when they lack informed selection and alignment with operational realities.
 
 👉[Fine-tuned LLM and trainingset used are available on Hugging Face](https://huggingface.co/Jidi1997/ClimateBERT_GPROP_Detector)
 
 ---
 
-**No.2: Words of (No-) Action: Regulatory Discretion and Shareholder Voice** (_Work in progress_)  
+**No.2: Words of (No-)Action: Regulatory Discretion and Shareholder Voice** (_Work in progress_)  
 With Christian Breitung and Sebastian Müller
 
 We investigate how the SEC allocates review effort and exercises regulatory discretion in determining shareholder proposals' access to the proxy ballot. The project introduces two innovations. First, we construct a hand-collected dataset of more than 5,300 SEC no-action letter correspondences and apply NLP methods to analyze shareholders' demands for corporate change, firms' arguments for proposal exclusion, and the SEC's responses to these competing claims. Second, we build a novel citation network comprising 16,017 historical SEC precedent nodes and 99,219 directed citation ties. Drawing on network-based measures, including in-degree centrality, co-citation, and PageRank, we examine how shareholders and firms strategically invoke, analogize, and distinguish prior rulings to support their arguments in ballot-access disputes.
@@ -235,7 +235,7 @@ We investigate how the SEC allocates review effort and exercises regulatory disc
 <div class="glass-card" markdown="1">
 ### Workshops and Conferences
 * The 4th HKU Governance and Sustainability Conference, participant (October 23, 2026, Hong Kong, China)
-* Workshop on Corporate Governance in the Era of Climate Change (Guest speaker: Roni Michaely, University of Hong Kong), Sichuan University, co-organizer (Est. 2026, Chengdu, China)
+* Workshop on Corporate Governance in the Era of Climate Change (Guest speaker: Roni Michaely, HKU), Sichuan University, co-organizer (Est. 2026, Chengdu, China)
 * Swedish House of Finance and ECGI Annual Conference on Corporate Governance, participant (August 27–28, 2024, Stockholm, Sweden)
 * The 2nd European Sustainable Finance Ph.D. Workshop, participant (June 18–29, 2024, Augsburg, Germany)
 * ESG Risk Management Framework for the Financial Sector, participant (May 29, 2024, Vienna, Austria)
