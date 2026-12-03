@@ -50,7 +50,7 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%63%61%6F%6A%69%64%69%63%6A%64@%31%36%33.%63%6F%6D", "_blank");
+          window.open("mailto:%63%61%6F%6A%69%64%69@%61%6C%75.%73%63%75.%65%64%75.%63%6E", "_blank");
         },
       },{
         id: 'social-linkedin',

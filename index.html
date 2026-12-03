@@ -80,23 +80,13 @@
   </head>
 
   <!-- Body -->
-  <body class="fixed-top-nav ">
+  <body class="fixed-top-nav sticky-bottom-footer">
     <!-- Header -->
     <header>
   <!-- Nav Bar -->
   <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation">
     <div class="container">
-      
-        <a class="navbar-brand title font-weight-lighter" href="/">
-          
-            
-              <span class="font-weight-bold">Jidi</span>
-            
-            
-            Cao
-          
-        </a>
-      
+      <a class="navbar-brand title font-weight-bold" href="/">Home</a>
       <!-- Navbar Toggle -->
       <button class="navbar-toggler collapsed ml-auto" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="sr-only">Toggle navigation</span>
@@ -216,40 +206,36 @@
     <div class="container mt-5" role="main">
       
         <div class="post">
-  <header class="post-header">
-    <h1 class="post-title">
-      
-        <span class="font-weight-bold">Jidi</span> 
-        Cao
-      
-    </h1>
-    <p class="desc">Ph.D. Candidate @ Sichuan University</p>
-  </header>
-
   <article>
     <div class="header-container clearfix">
       <div class="header-intro">
-        <div class="glass-card">
+        <div class="glass-card" id="bio">
   <h3 id="bio">Bio</h3>
-  <p>👋 Welcome! I am a Ph.D. Candidate in Corporate Finance at Sichuan University. I am on the 2026/2027 academic job market and available for interviews (<a href="/assets/pdf/2-CV-CAO.pdf?v=20261129">My CV</a>).</p>
+  <p>I hold a Ph.D. in Corporate Finance from Sichuan University (June 2026). I am on the 2026/2027 academic job market and available for interviews.</p>
 
-  <p>🌏 I study corporate governance and sustainability, and I’m enthusiastic about large language models, text analysis, agentic AI and their use in research (see my <a href="/repositories/">personal repository</a>).</p>
+  <p>I study corporate governance and sustainability, and I’m enthusiastic about large language models, text analysis, agentic AI and their use in research (see my <a href="/repositories/">personal repository</a>).</p>
 
-  <p>🇩🇪 I was sponsored by the China Scholarship Council (CSC) as a visiting Ph.D student in Finance at TUM School of Management, Technical University of Munich, Germany (2023–2024).</p>
-
-  <p>🇫🇷 🇱🇺 Prior to doctoral research, I earned a Master’s degree in Accounting and Finance from EDHEC Business School in France (2021), and worked as a financial analyst at PingPong Payment S.A. in Luxembourg (2021).</p>
+  <div class="bio-item">
+  <span class="bio-flag" aria-hidden="true">🇩🇪</span>
+  <span>I was sponsored by the China Scholarship Council (CSC) as a visiting Ph.D student in Finance at TUM School of Management, Technical University of Munich, Germany (2023–2024).</span>
 </div>
 
-<div class="glass-card">
+  <div class="bio-item">
+  <span class="bio-flag bio-flag-dual" aria-hidden="true">🇫🇷 🇱🇺</span>
+  <span>Prior to doctoral research, I earned a Master's degree in Accounting and Finance from EDHEC Business School in France (2021), and worked as a financial analyst at PingPong Payment S.A. in Luxembourg (2021).</span>
+</div>
+</div>
+
+<div class="glass-card" id="interests">
   <h3 id="research-interests">Research Interests</h3>
-  <ul>
-    <li>Shareholder activism</li>
-    <li>Sustainable finance</li>
-    <li>AI delegation and governance</li>
-  </ul>
+  <ul class="interests-strip">
+  <li>Shareholder activism</li>
+  <li>Sustainable finance</li>
+  <li>AI delegation and governance</li>
+</ul>
 </div>
 
-<div class="glass-card">
+<div class="glass-card" id="papers">
   <h3 id="working-papers">Working Papers</h3>
 
   <p><strong>No.1: <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6944718" rel="external nofollow noopener" target="_blank">Silencing the Green Engine: How Shareholder Voice Suppresses Innovation</a></strong> (<em>Job market paper</em>)</p>
@@ -425,7 +411,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
   <p>Using large language models to classify environmental shareholder proposals, we find that green innovation declines after proposals reach a public vote, particularly for those demanding disclosures. This weakening of innovation incentives is consistent with managerial defensive retrenchment rather than task substitution. Targeted firms curb climate discussions and adopt fewer green pay metrics, yet suffer more environmental incidents. Conversely, voted proposals promote patenting among environmental laggards, during climate-concern periods, and under institutional sponsorship. Our findings highlight the costs of unresolved public proposals when they lack informed selection and alignment with operational realities.</p>
 
-  <p>👉<a href="https://huggingface.co/Jidi1997/ClimateBERT_GPROP_Detector" rel="external nofollow noopener" target="_blank">Fine-tuned LLM and trainingset used are available on Hugging Face</a></p>
+  <p>→ <a href="https://huggingface.co/Jidi1997/ClimateBERT_GPROP_Detector" rel="external nofollow noopener" target="_blank">Fine-tuned LLM and trainingset used are available on Hugging Face</a></p>
 
   <hr>
 
@@ -434,7 +420,7 @@ With Christian Breitung and Sebastian Müller</p>
 
   <p>We investigate how the SEC allocates review effort and exercises regulatory discretion in determining shareholder proposals’ access to the proxy ballot. The project introduces two innovations. First, we construct a hand-collected dataset of more than 5,300 SEC no-action letter correspondences and apply NLP methods to analyze shareholders’ demands for corporate change, firms’ arguments for proposal exclusion, and the SEC’s responses to these competing claims. Second, we build a novel citation network comprising 16,017 historical SEC precedent nodes and 99,219 directed citation ties. Drawing on network-based measures, including in-degree centrality, co-citation, and PageRank, we examine how shareholders and firms strategically invoke, analogize, and distinguish prior rulings to support their arguments in ballot-access disputes.</p>
 
-  <p>👉 <a href="/assets/html/sec-precedent-network/" target="_blank" rel="noopener noreferrer">Explore the interactive SEC Rule 14a-8 precedent citation network</a></p>
+  <p>→ <a href="/assets/html/sec-precedent-network/" target="_blank" rel="noopener noreferrer">Explore the interactive SEC Rule 14a-8 precedent citation network</a></p>
 
   <figure>
   <picture>
@@ -456,7 +442,7 @@ With Christian Breitung and Sebastian Müller</p>
 
 </div>
 
-<div class="glass-card">
+<div class="glass-card" id="workshops">
   <h3 id="workshops-and-conferences">Workshops and Conferences</h3>
   <ul>
     <li>The 4th HKU Governance and Sustainability Conference, participant (October 23, 2026, Hong Kong, China)</li>
@@ -470,7 +456,7 @@ With Christian Breitung and Sebastian Müller</p>
 
       </div>
       
-        <div class="header-profile">
+        <aside class="header-profile" aria-label="Profile">
           
             
             
@@ -498,19 +484,33 @@ With Christian Breitung and Sebastian Müller</p>
 </figure>
 
           
+          <h1 class="rail-name">Jidi Cao</h1>
+          <p class="rail-degree">Ph.D. in Corporate Finance</p>
           
             <div class="more-info">
 <p>Business School, Sichuan University</p> <p>Chengdu, China</p>
 </div>
           
+          <a class="rail-cv-btn" href="/assets/pdf/2-CV-CAO.pdf?v=20261129" target="_blank" rel="noopener noreferrer">View CV (PDF) ↗</a>
           
             <div class="profile-social">
               <div class="contact-icons">
-<a href="mailto:caojidicjd@163.com" title="Email"><i class="fa-solid fa-envelope"></i></a> <a href="https://www.linkedin.com/in/jidi-cao-b92522192" title="Linkedin username" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-linkedin"></i></a> <a href="https://scholar.google.com/citations?user=vMY3pmgAAAAJ" title="Scholar userid" rel="external nofollow noopener" target="_blank"><i class="ai ai-google-scholar"></i></a> <a href="https://github.com/Jidi1997" title="Github username" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-github"></i></a> <a href="https://huggingface.co/Jidi1997" title="Hugging Face" rel="external nofollow noopener" target="_blank"><i class="icon-huggingface"></i></a>
+<a href="mailto:caojidi@alu.scu.edu.cn" title="Email"><i class="fa-solid fa-envelope"></i></a> <a href="https://www.linkedin.com/in/jidi-cao-b92522192" title="Linkedin username" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-linkedin"></i></a> <a href="https://scholar.google.com/citations?user=vMY3pmgAAAAJ" title="Scholar userid" rel="external nofollow noopener" target="_blank"><i class="ai ai-google-scholar"></i></a> <a href="https://github.com/Jidi1997" title="Github username" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-github"></i></a> <a href="https://huggingface.co/Jidi1997" title="Hugging Face" rel="external nofollow noopener" target="_blank"><i class="icon-huggingface"></i></a>
 </div>
             </div>
           
-        </div>
+          
+            <nav class="rail-toc" aria-label="On this page">
+              <div class="rail-toc-title">On this page</div>
+              <ul>
+                <li><a href="#bio" data-toc-link="bio" class="active">Bio</a></li>
+                <li><a href="#interests" data-toc-link="interests">Research Interests</a></li>
+                <li><a href="#papers" data-toc-link="papers">Working Papers</a></li>
+                <li><a href="#workshops" data-toc-link="workshops">Workshops &amp; Conferences</a></li>
+              </ul>
+            </nav>
+          
+        </aside>
       
     </div>
 
@@ -518,6 +518,28 @@ With Christian Breitung and Sebastian Müller</p>
 
     
   </article>
+  
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        var links = document.querySelectorAll('.rail-toc a[data-toc-link]');
+        if (!links.length || !('IntersectionObserver' in window)) return;
+        var sections = ['bio', 'interests', 'papers', 'workshops']
+          .map(function (id) { return document.getElementById(id); })
+          .filter(Boolean);
+        var setActive = function (id) {
+          links.forEach(function (link) {
+            link.classList.toggle('active', link.getAttribute('data-toc-link') === id);
+          });
+        };
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) setActive(entry.target.id);
+          });
+        }, { rootMargin: '-20% 0px -65% 0px', threshold: 0 });
+        sections.forEach(function (sec) { observer.observe(sec); });
+      });
+    </script>
+  
 </div>
 
       
@@ -527,8 +549,10 @@ With Christian Breitung and Sebastian Müller</p>
     
 
 
-  <footer class="fixed-bottom" role="contentinfo">
-    <div class="container mt-0">
+  <footer class="sticky-bottom mt-5" role="contentinfo">
+    
+
+    <div class="container">
       
   © Copyright 2026
   Jidi
