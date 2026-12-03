@@ -2,25 +2,13 @@
 layout: default
 ---
 <div class="post">
-  <header class="post-header">
-    <h1 class="post-title">
-      {% if site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        {{ site.last_name }}
-      {% else %}
-        {{ site.title }}
-      {% endif %}
-    </h1>
-    <p class="desc">{{ page.subtitle }}</p>
-  </header>
-
   <article>
     <div class="header-container clearfix">
       <div class="header-intro">
         {{ content }}
       </div>
       {% if page.profile %}
-        <div class="header-profile">
+        <aside class="header-profile" aria-label="Profile">
           {% if page.profile.image %}
             {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
             {% if page.profile.image_circular %}
@@ -31,15 +19,29 @@ layout: default
             {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px) 30vw, 95vw"{% endcapture %}
             {% include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image cache_bust=true %}
           {% endif %}
+          <h1 class="rail-name">Jidi Cao</h1>
+          <p class="rail-degree">Ph.D. in Corporate Finance</p>
           {% if page.profile.more_info %}
             <div class="more-info">{{ page.profile.more_info }}</div>
           {% endif %}
+          <a class="rail-cv-btn" href="{{ '/assets/pdf/2-CV-CAO.pdf' | relative_url }}?v=20261129" target="_blank" rel="noopener noreferrer">View CV (PDF) ↗</a>
           {% if page.social %}
             <div class="profile-social">
               <div class="contact-icons">{% social_links %}</div>
             </div>
           {% endif %}
-        </div>
+          {% if page.url == '/' %}
+            <nav class="rail-toc" aria-label="On this page">
+              <div class="rail-toc-title">On this page</div>
+              <ul>
+                <li><a href="#bio" data-toc-link="bio" class="active">Bio</a></li>
+                <li><a href="#interests" data-toc-link="interests">Research Interests</a></li>
+                <li><a href="#papers" data-toc-link="papers">Working Papers</a></li>
+                <li><a href="#workshops" data-toc-link="workshops">Workshops &amp; Conferences</a></li>
+              </ul>
+            </nav>
+          {% endif %}
+        </aside>
       {% endif %}
     </div>
 
@@ -49,4 +51,26 @@ layout: default
       {% include newsletter.liquid center=true %}
     {% endif %}
   </article>
+  {% if page.url == '/' %}
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        var links = document.querySelectorAll('.rail-toc a[data-toc-link]');
+        if (!links.length || !('IntersectionObserver' in window)) return;
+        var sections = ['bio', 'interests', 'papers', 'workshops']
+          .map(function (id) { return document.getElementById(id); })
+          .filter(Boolean);
+        var setActive = function (id) {
+          links.forEach(function (link) {
+            link.classList.toggle('active', link.getAttribute('data-toc-link') === id);
+          });
+        };
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) setActive(entry.target.id);
+          });
+        }, { rootMargin: '-20% 0px -65% 0px', threshold: 0 });
+        sections.forEach(function (sec) { observer.observe(sec); });
+      });
+    </script>
+  {% endif %}
 </div>
