@@ -1752,9 +1752,14 @@ mjx-container[jax="CHTML"][display="true"] {
 
 // Ensure markdown rendered inside glass-card has proper spacing
 .glass-card p {
-  margin-bottom: 1.15rem;
-  font-size: 0.95rem;
-  line-height: 1.65;
+  margin-bottom: 0.85rem;
+  font-size: 0.91rem;
+  line-height: 1.62;
+}
+
+.glass-card li {
+  font-size: 0.91rem;
+  line-height: 1.62;
 }
 
 // Medium zoom overlay & image z-index fix for glass cards
