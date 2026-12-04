@@ -28,9 +28,9 @@ I hold a Ph.D. in Corporate Finance from Sichuan University (June 2026). I am on
 
 I study corporate governance and sustainability, and I'm enthusiastic about large language models, text analysis, agentic AI and their use in research (see my [personal repository](/repositories/)).
 
-I was sponsored by the China Scholarship Council (CSC) as a visiting Ph.D student in Finance at TUM School of Management, Technical University of Munich, Germany 🇩🇪 (2023–2024).
+I was sponsored by the China Scholarship Council (CSC) as a visiting Ph.D student in Finance at TUM School of Management, Technical University of Munich, Germany 🇩🇪 (2023–24).
 
-Prior to doctoral research, I earned a Master's degree in Accounting and Finance from EDHEC Business School in France 🇫🇷 (2021), and worked as a financial analyst at PingPong Payment S.A. in Luxembourg 🇱🇺 (2021).
+Prior to doctoral research, I earned a Master's degree in Accounting and Finance from EDHEC Business School in France 🇫🇷 (2019–20), and worked as a financial analyst at PingPong Payment S.A. in Luxembourg 🇱🇺 (2020–21).
 </div>
 
 <div class="glass-card" id="interests" markdown="1">
@@ -229,7 +229,7 @@ We investigate how the SEC allocates review effort and exercises regulatory disc
 
 → <a href="{{ '/assets/html/sec-precedent-network/' | relative_url }}" target="_blank" rel="noopener noreferrer">Explore the interactive SEC Rule 14a-8 precedent citation network</a>
 
-{% include figure.liquid loading="lazy" path="assets/img/sec_nal_precedent_citation_network.png" class="img-fluid rounded z-depth-1" width="100%" zoomable=true avoid_scaling=true alt="SEC NAL precedent citation network" caption="SEC NAL precedent citation network (click the link above for the interactive version)" %}
+{% include figure.liquid loading="eager" path="assets/img/sec_nal_precedent_citation_network.webp" class="img-fluid rounded z-depth-1" width="100%" zoomable=true avoid_scaling=true alt="SEC NAL precedent citation network" caption="SEC NAL precedent citation network (click the link above for the interactive version)" %}
 </div>
 
 
