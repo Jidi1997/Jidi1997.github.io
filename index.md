@@ -23,14 +23,14 @@ social: true # includes social icons at the bottom of the page
 ---
 
 <div class="glass-card" id="bio" markdown="1">
-### Bio
+### About Me
 I hold a Ph.D. in Corporate Finance from Sichuan University (June 2026). I am on the 2026/2027 academic job market and available for interviews.
 
 I study corporate governance and sustainability, and I'm enthusiastic about large language models, text analysis, agentic AI and their use in research (see my [personal repository](/repositories/)).
 
 I was sponsored by the China Scholarship Council (CSC) as a visiting Ph.D student in Finance at TUM School of Management, Technical University of Munich, Germany 🇩🇪 (2023–24).
 
-Prior to doctoral research, I earned a Master's degree in Accounting and Finance from EDHEC Business School in France 🇫🇷 (2019–20), and worked as a financial analyst at PingPong Payment S.A. in Luxembourg 🇱🇺 (2020–21).
+Prior to doctoral study, I earned a Master's degree in Accounting and Finance from EDHEC Business School in France 🇫🇷 (2019–20), and worked as a financial analyst at PingPong Payment S.A. in Luxembourg 🇱🇺 (2020–21).
 </div>
 
 <div class="glass-card" id="interests" markdown="1">
