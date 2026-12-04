@@ -432,6 +432,18 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+.toggle-container {
+  display: flex;
+  align-items: center;
+}
+
+#light-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 0.55rem;
+}
+
 // Social (bottom)
 
 .social {
