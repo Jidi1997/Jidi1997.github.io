@@ -231,12 +231,12 @@ We investigate how the SEC allocates review effort and exercises regulatory disc
 
 <div class="glass-card" id="workshops" markdown="1">
 ### Workshops and Conferences
-<ul class="workshop-list">
-  <li><span class="workshop-year">2026</span><span class="workshop-detail">The 4th HKU Governance and Sustainability Conference, participant (October 23, Hong Kong, China)</span></li>
-  <li><span class="workshop-year">2026</span><span class="workshop-detail">Workshop on Corporate Governance in the Era of Climate Change (Guest speaker: Roni Michaely, HKU), Sichuan University, co-organizer (Chengdu, China)</span></li>
-  <li><span class="workshop-year">2024</span><span class="workshop-detail">Swedish House of Finance and ECGI Annual Conference on Corporate Governance, participant (August 27–28, Stockholm, Sweden)</span></li>
-  <li><span class="workshop-year">2024</span><span class="workshop-detail">The 2nd European Sustainable Finance Ph.D. Workshop, participant (June 18–29, Augsburg, Germany)</span></li>
-  <li><span class="workshop-year">2024</span><span class="workshop-detail">ESG Risk Management Framework for the Financial Sector, participant (May 29, Vienna, Austria)</span></li>
-  <li><span class="workshop-year">2023</span><span class="workshop-detail">Workshop on Current Research Trends in Sustainable Finance, poster presenter (November 16–17, Heilbronn, Germany)</span></li>
-</ul>
+<div class="workshop-list">
+  <div class="workshop-row"><span class="workshop-year">2026</span><span class="workshop-detail">The 4th HKU Governance and Sustainability Conference, participant (October 23, Hong Kong, China)</span></div>
+  <div class="workshop-row"><span class="workshop-year">2026</span><span class="workshop-detail">Workshop on Corporate Governance in the Era of Climate Change (Guest speaker: Roni Michaely, HKU), Sichuan University, co-organizer (Chengdu, China)</span></div>
+  <div class="workshop-row"><span class="workshop-year">2024</span><span class="workshop-detail">Swedish House of Finance and ECGI Annual Conference on Corporate Governance, participant (August 27–28, Stockholm, Sweden)</span></div>
+  <div class="workshop-row"><span class="workshop-year">2024</span><span class="workshop-detail">The 2nd European Sustainable Finance Ph.D. Workshop, participant (June 18–29, Augsburg, Germany)</span></div>
+  <div class="workshop-row"><span class="workshop-year">2024</span><span class="workshop-detail">ESG Risk Management Framework for the Financial Sector, participant (May 29, Vienna, Austria)</span></div>
+  <div class="workshop-row"><span class="workshop-year">2023</span><span class="workshop-detail">Workshop on Current Research Trends in Sustainable Finance, poster presenter (November 16–17, Heilbronn, Germany)</span></div>
+</div>
 </div>  
