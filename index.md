@@ -28,15 +28,9 @@ I hold a Ph.D. in Corporate Finance from Sichuan University (June 2026). I am on
 
 I study corporate governance and sustainability, and I'm enthusiastic about large language models, text analysis, agentic AI and their use in research (see my [personal repository](/repositories/)).
 
-<div class="bio-item">
-  <span class="bio-flag" aria-hidden="true">🇩🇪</span>
-  <span>I was sponsored by the China Scholarship Council (CSC) as a visiting Ph.D student in Finance at TUM School of Management, Technical University of Munich, Germany (2023–2024).</span>
-</div>
+I was sponsored by the China Scholarship Council (CSC) as a visiting Ph.D student in Finance at TUM School of Management, Technical University of Munich, Germany 🇩🇪 (2023–2024).
 
-<div class="bio-item">
-  <span class="bio-flag bio-flag-dual" aria-hidden="true">🇫🇷 🇱🇺</span>
-  <span>Prior to doctoral research, I earned a Master's degree in Accounting and Finance from EDHEC Business School in France (2021), and worked as a financial analyst at PingPong Payment S.A. in Luxembourg (2021).</span>
-</div>
+Prior to doctoral research, I earned a Master's degree in Accounting and Finance from EDHEC Business School in France 🇫🇷 (2021), and worked as a financial analyst at PingPong Payment S.A. in Luxembourg 🇱🇺 (2021).
 </div>
 
 <div class="glass-card" id="interests" markdown="1">
