@@ -5,11 +5,11 @@
 // Typography
 
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 p,
@@ -1752,7 +1752,9 @@ mjx-container[jax="CHTML"][display="true"] {
 
 // Ensure markdown rendered inside glass-card has proper spacing
 .glass-card p {
-  margin-bottom: 1.25rem;
+  margin-bottom: 1.15rem;
+  font-size: 0.95rem;
+  line-height: 1.65;
 }
 
 // Medium zoom overlay & image z-index fix for glass cards
