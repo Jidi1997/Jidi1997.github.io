@@ -24,13 +24,9 @@ social: true # includes social icons at the bottom of the page
 
 <div class="glass-card" id="bio" markdown="1">
 ### About Me
-I hold a Ph.D. in Corporate Finance from Sichuan University (June 2026). I am on the 2026/2027 academic job market and available for interviews.
+I hold a Ph.D. in Corporate Finance from Sichuan University (June 2026) and am on the 2026/2027 academic job market and available for interviews. I study corporate governance and sustainability, and I'm enthusiastic about large language models, text analysis, agentic AI and their use in research (see my [personal repository](/repositories/)).
 
-I study corporate governance and sustainability, and I'm enthusiastic about large language models, text analysis, agentic AI and their use in research (see my [personal repository](/repositories/)).
-
-I was sponsored by the China Scholarship Council (CSC) as a visiting Ph.D student in Finance at TUM School of Management, Technical University of Munich, Germany 🇩🇪 (2023–24).
-
-Prior to doctoral study, I earned a Master's degree in Accounting and Finance from EDHEC Business School in France 🇫🇷 (2019–20), and worked as a financial analyst at PingPong Payment S.A. in Luxembourg 🇱🇺 (2020–21).
+I was sponsored by the China Scholarship Council (CSC) as a visiting Ph.D student in Finance at TUM School of Management, Technical University of Munich, Germany 🇩🇪 (2023–24). Prior to doctoral study, I earned a Master's degree in Accounting and Finance from EDHEC Business School in France 🇫🇷 (2019–20), and worked as a financial analyst at PingPong Payment S.A. in Luxembourg 🇱🇺 (2020–21).
 </div>
 
 <div class="glass-card" id="interests" markdown="1">
@@ -235,10 +231,12 @@ We investigate how the SEC allocates review effort and exercises regulatory disc
 
 <div class="glass-card" id="workshops" markdown="1">
 ### Workshops and Conferences
-* The 4th HKU Governance and Sustainability Conference, participant (October 23, 2026, Hong Kong, China)
-* Workshop on Corporate Governance in the Era of Climate Change (Guest speaker: Roni Michaely, HKU), Sichuan University, co-organizer (Est. 2026, Chengdu, China)
-* Swedish House of Finance and ECGI Annual Conference on Corporate Governance, participant (August 27–28, 2024, Stockholm, Sweden)
-* The 2nd European Sustainable Finance Ph.D. Workshop, participant (June 18–29, 2024, Augsburg, Germany)
-* ESG Risk Management Framework for the Financial Sector, participant (May 29, 2024, Vienna, Austria)
-* Workshop on Current Research Trends in Sustainable Finance, poster presenter (November 16–17, 2023, Heilbronn, Germany)
+<ul class="workshop-list">
+  <li><span class="workshop-year">2026</span><span class="workshop-detail">The 4th HKU Governance and Sustainability Conference, participant (October 23, Hong Kong, China)</span></li>
+  <li><span class="workshop-year">2026</span><span class="workshop-detail">Workshop on Corporate Governance in the Era of Climate Change (Guest speaker: Roni Michaely, HKU), Sichuan University, co-organizer (Chengdu, China)</span></li>
+  <li><span class="workshop-year">2024</span><span class="workshop-detail">Swedish House of Finance and ECGI Annual Conference on Corporate Governance, participant (August 27–28, Stockholm, Sweden)</span></li>
+  <li><span class="workshop-year">2024</span><span class="workshop-detail">The 2nd European Sustainable Finance Ph.D. Workshop, participant (June 18–29, Augsburg, Germany)</span></li>
+  <li><span class="workshop-year">2024</span><span class="workshop-detail">ESG Risk Management Framework for the Financial Sector, participant (May 29, Vienna, Austria)</span></li>
+  <li><span class="workshop-year">2023</span><span class="workshop-detail">Workshop on Current Research Trends in Sustainable Finance, poster presenter (November 16–17, Heilbronn, Germany)</span></li>
+</ul>
 </div>  

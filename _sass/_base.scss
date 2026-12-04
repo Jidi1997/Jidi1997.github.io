@@ -1762,6 +1762,36 @@ mjx-container[jax="CHTML"][display="true"] {
   line-height: 1.62;
 }
 
+.workshop-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 !important;
+
+  li {
+    display: flex;
+    align-items: baseline;
+    gap: 0.9rem;
+    margin-bottom: 0.55rem;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .workshop-year {
+    flex: 0 0 2.6rem;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--global-theme-color);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .workshop-detail {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
 // Medium zoom overlay & image z-index fix for glass cards
 .medium-zoom-overlay {
   z-index: 99998 !important;
