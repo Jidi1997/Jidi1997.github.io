@@ -73,6 +73,9 @@ def inspect_manifest(manifest: dict, only_ids: set[str] | None = None) -> tuple[
             tgt = REPO_ROOT / rel_t
             if not tgt.exists() or sha256_file(tgt) != src_hash:
                 target_diffs.append(rel_t)
+        webp_rel = item.get("webp_target")
+        if webp_rel and not (REPO_ROOT / webp_rel).exists():
+            target_diffs.append(webp_rel)
 
         status = "CHANGED" if target_diffs else "IN_SYNC"
         rows.append({
@@ -123,6 +126,20 @@ def apply_sync(rows: list[dict]) -> list[str]:
             tgt.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(src, tgt)
             print(f"  Synced -> {rel_t}")
+
+        webp_rel = item.get("webp_target")
+        if webp_rel:
+            from PIL import Image
+
+            webp_tgt = REPO_ROOT / webp_rel
+            webp_tgt.parent.mkdir(parents=True, exist_ok=True)
+            max_w = int(item.get("webp_max_width", 2200))
+            with Image.open(src) as im:
+                if im.width > max_w:
+                    new_h = round(im.height * max_w / im.width)
+                    im = im.resize((max_w, new_h), Image.Resampling.LANCZOS)
+                im.save(webp_tgt, "WEBP", quality=85, method=6)
+            print(f"  Generated WebP -> {webp_rel} ({webp_tgt.stat().st_size:,} bytes)")
 
         cb = item.get("cache_bust")
         if cb:
