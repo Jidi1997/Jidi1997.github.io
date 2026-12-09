@@ -165,7 +165,7 @@ def build_jekyll() -> None:
     env = os.environ.copy()
     env["LC_ALL"] = "en_US.UTF-8"
     env["LANG"] = "en_US.UTF-8"
-    env["PATH"] = f"/opt/homebrew/opt/ruby/bin:/opt/homebrew/bin:{env.get('PATH', '')}"
+    env["PATH"] = f"/opt/homebrew/opt/ruby/bin:/opt/homebrew/bin:/opt/miniconda3/bin:{env.get('PATH', '')}"
     res = subprocess.run(["bundle", "exec", "jekyll", "build"], cwd=str(REPO_ROOT), env=env, text=True)
     if res.returncode != 0:
         raise RuntimeError("Jekyll build failed.")
