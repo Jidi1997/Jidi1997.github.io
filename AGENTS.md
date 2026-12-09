@@ -16,3 +16,5 @@
 - The `publications` page (`_pages/publications.md` and `_bibliography/papers.bib`) must strictly align with the publications listed in the current CV PDF (`assets/pdf/CV-Jidi-CAO.pdf`).
 - Do not keep extraneous papers on the publications page that are excluded from the official CV.
 - Always verify live deployment by checking the live URL after pushing.
+- Use `./bin/publish.sh --only <id>` for routine mapped-asset updates so SHA-256 validation, cache-busting, Jekyll build, and dual-branch deployment stay atomic.
+- Never commit or unignore `bin/asset_manifest.yml` (contains local-only source paths).

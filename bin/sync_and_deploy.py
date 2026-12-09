@@ -256,6 +256,7 @@ def main() -> int:
     parser.add_argument("--build-only", action="store_true", help="Sync changed assets and build Jekyll without pushing.")
     parser.add_argument("--yes", action="store_true", help="Skip interactive confirmation before commit & push.")
     parser.add_argument("--only", action="append", help="Comma-separated mapping IDs to inspect/sync (can be repeated).")
+    parser.add_argument("--force", action="store_true", help="Build and deploy even if all selected assets are IN_SYNC and repo is clean.")
     parser.add_argument("-m", "--message", help="Custom git commit message.")
     args = parser.parse_args()
 
@@ -286,6 +287,11 @@ def main() -> int:
         return 1
 
     if args.check:
+        return 0
+
+    has_asset_changes = any(r["status"] == "CHANGED" for r in rows)
+    if not has_asset_changes and not dirty and not args.force:
+        print("\nAll selected assets are IN_SYNC and repo is clean. Skipping build and push.")
         return 0
 
     synced_ids = apply_sync(rows)
