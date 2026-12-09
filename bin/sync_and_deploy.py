@@ -54,10 +54,12 @@ def validate_source(src: Path, rule: str | None) -> tuple[bool, str]:
     return True, f"{size:,} bytes"
 
 
-def inspect_manifest(manifest: dict) -> tuple[list[dict], list[str]]:
+def inspect_manifest(manifest: dict, only_ids: set[str] | None = None) -> tuple[list[dict], list[str]]:
     """Compare each mapping's source against its targets and inspect git status."""
     rows: list[dict] = []
     for item in manifest.get("mappings", []):
+        if only_ids is not None and item.get("id") not in only_ids:
+            continue
         src = Path(item["source"]).expanduser()
         ok, detail = validate_source(src, item.get("validate"))
         if not ok:
@@ -146,7 +148,7 @@ def build_jekyll() -> None:
     env = os.environ.copy()
     env["LC_ALL"] = "en_US.UTF-8"
     env["LANG"] = "en_US.UTF-8"
-    env["PATH"] = f"/opt/homebrew/opt/ruby/bin:{env.get('PATH', '')}"
+    env["PATH"] = f"/opt/homebrew/opt/ruby/bin:/opt/homebrew/bin:{env.get('PATH', '')}"
     res = subprocess.run(["bundle", "exec", "jekyll", "build"], cwd=str(REPO_ROOT), env=env, text=True)
     if res.returncode != 0:
         raise RuntimeError("Jekyll build failed.")
@@ -188,7 +190,7 @@ def deploy_branches(manifest: dict, synced_ids: list[str], commit_msg: str | Non
     run_cmd(["git", "worktree", "add", str(wt_dir), f"origin/{deploy_branch}"])
     try:
         subprocess.run(
-            ["rsync", "-a", "--delete", "--exclude=.git", "--exclude=AGENTS.md", f"{REPO_ROOT / '_site'}/", f"{wt_dir}/"],
+            ["rsync", "-a", "--delete", "--exclude=.git", "--exclude=.github", "--exclude=.nojekyll", "--exclude=CNAME", "--exclude=AGENTS.md", f"{REPO_ROOT / '_site'}/", f"{wt_dir}/"],
             check=True,
         )
         wt_status = run_cmd(["git", "status", "--porcelain"], cwd=wt_dir).stdout.strip()
@@ -209,7 +211,7 @@ def deploy_branches(manifest: dict, synced_ids: list[str], commit_msg: str | Non
             shutil.rmtree(wt_dir, ignore_errors=True)
 
 
-def verify_live(manifest: dict) -> None:
+def verify_live(manifest: dict, only_ids: set[str] | None = None) -> None:
     """Verify live HTTP 200 status for homepage and mapped targets."""
     site_url = manifest["site_url"].rstrip("/")
     print(f"\n=== Verifying Live Site ({site_url}) ===")
@@ -217,6 +219,8 @@ def verify_live(manifest: dict) -> None:
     ts = int(time.time())
     urls = [f"{site_url}/?nocache={ts}"]
     for item in manifest.get("mappings", []):
+        if only_ids is not None and item.get("id") not in only_ids:
+            continue
         for rel_t in item.get("targets", []):
             urls.append(f"{site_url}/{rel_t}?nocache={ts}")
 
@@ -234,6 +238,7 @@ def main() -> int:
     parser.add_argument("--check", action="store_true", help="Read-only SHA-256 check without copying or building.")
     parser.add_argument("--build-only", action="store_true", help="Sync changed assets and build Jekyll without pushing.")
     parser.add_argument("--yes", action="store_true", help="Skip interactive confirmation before commit & push.")
+    parser.add_argument("--only", action="append", help="Comma-separated mapping IDs to inspect/sync (can be repeated).")
     parser.add_argument("-m", "--message", help="Custom git commit message.")
     args = parser.parse_args()
 
@@ -242,7 +247,20 @@ def main() -> int:
         return 1
 
     manifest = yaml.safe_load(MANIFEST_PATH.read_text(encoding="utf-8"))
-    rows, dirty = inspect_manifest(manifest)
+    only_ids: set[str] | None = None
+    if args.only:
+        requested = [mid.strip() for raw in args.only for mid in raw.split(",") if mid.strip()]
+        known_ids = {item.get("id") for item in manifest.get("mappings", [])}
+        unknown = [mid for mid in requested if mid not in known_ids]
+        if unknown:
+            print(
+                f"Unknown mapping ID(s): {', '.join(unknown)}. Known: {', '.join(sorted(k for k in known_ids if k))}",
+                file=sys.stderr,
+            )
+            return 1
+        only_ids = set(requested)
+
+    rows, dirty = inspect_manifest(manifest, only_ids)
     print_status(rows, dirty)
 
     invalid = [r for r in rows if r["status"] == "INVALID_SRC"]
@@ -267,7 +285,7 @@ def main() -> int:
             return 0
 
     deploy_branches(manifest, synced_ids, args.message)
-    verify_live(manifest)
+    verify_live(manifest, only_ids)
     return 0
 
 

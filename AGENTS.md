@@ -13,6 +13,6 @@
 - All live site emergency fixes and asset updates should be made directly on `gh-pages` or through standard content files on `main`.
 
 ## 3. Publication & CV Consistency
-- The `publications` page (`_pages/publications.md` and `_bibliography/papers.bib`) must strictly align with the publications listed in the current CV PDF (`assets/pdf/2-CV-CAO.pdf`).
+- The `publications` page (`_pages/publications.md` and `_bibliography/papers.bib`) must strictly align with the publications listed in the current CV PDF (`assets/pdf/CV-Jidi-CAO.pdf`).
 - Do not keep extraneous papers on the publications page that are excluded from the official CV.
 - Always verify live deployment by checking the live URL after pushing.
